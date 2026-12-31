@@ -1,4 +1,10 @@
 <!DOCTYPE html>
+المشكلة في الكود هي أنك قمت بلصق وسم صورة كامل داخل خاصية `src` لوسم صورة آخر، مما أدى لظهور النصوص البرمجية وتلف التصميم.
+
+لإصلاح ذلك تماماً، **قم بمسح كل ما هو موجود في الملف حالياً (من السطر الأول إلى الأخير)**، ثم انسخ الكود النظيف التالي وضعه مكانه، فهو يحتوي على البطاقات الخمس مرتبطة بالروابط الصحيحة التي أرسلتها:
+
+```html
+<!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
     <meta charset="UTF-8">
@@ -21,9 +27,9 @@
         <h2 class="text-2xl font-bold text-center mb-8">خدمات الشحن المتاحة</h2>
         
         <div class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-5xl mx-auto">
-            <!-- البطاقة الأولى -->
+            <!-- البطاقة الأولى: ببجي -->
             <div class="bg-gray-800 rounded-xl overflow-hidden shadow-lg border border-gray-700 flex flex-col">
-                <img src="<img src="https://imgsharehub.com/i/ccn0j465.webp" alt="Image hosted on ImgShareHub" class="w-full h-48 object-cover">" alt="شحن شدات" class="w-full h-48 object-cover">
+                <img src="https://imgsharehub.com/i/h5089sz4.webp" alt="شحن شدات ببجي" class="w-full h-48 object-cover">
                 <div class="p-4 flex-grow flex flex-col justify-between">
                     <div>
                         <h3 class="text-xl font-bold mb-2">شحن شدات ببجي</h3>
@@ -33,21 +39,21 @@
                 </div>
             </div>
 
-            <!-- البطاقة الثانية -->
+            <!-- البطاقة الثانية: فورتنايت -->
             <div class="bg-gray-800 rounded-xl overflow-hidden shadow-lg border border-gray-700 flex flex-col">
-                <img src="<img src="https://imgsharehub.com/i/3r2q0p99.webp" alt="Image hosted on ImgShareHub" class="w-full h-48 object-cover">" alt="شحن فورتنايت" class="w-full h-48 object-cover">
+                <img src="https://imgsharehub.com/i/ccn0j465.webp" alt="شحن فيبوكس فورتنايت" class="w-full h-48 object-cover">
                 <div class="p-4 flex-grow flex flex-col justify-between">
                     <div>
                         <h3 class="text-xl font-bold mb-2">شحن فيبوكس فورتنايت</h3>
                         <p class="text-gray-400 text-sm mb-4">احصل على أحدث السكنات والأدوات فوراً.</p>
                     </div>
-                    <button class="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded-lg transition">شحن الآن</button>
+                    <button class="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded-lg transition">ชحن الآن</button>
                 </div>
             </div>
 
-            <!-- البطاقة الثالثة -->
+            <!-- البطاقة الثالثة: براول ستارز -->
             <div class="bg-gray-800 rounded-xl overflow-hidden shadow-lg border border-gray-700 flex flex-col">
-                <img src="<img src="https://imgsharehub.com/i/h5089sz4.webp" alt="Image hosted on ImgShareHub" class="w-full h-48 object-cover">" alt="شحن براول ستارز" class="w-full h-48 object-cover">
+                <img src="https://imgsharehub.com/i/d62ucekb.webp" alt="شحن جواهر براول ستارز" class="w-full h-48 object-cover">
                 <div class="p-4 flex-grow flex flex-col justify-between">
                     <div>
                         <h3 class="text-xl font-bold mb-2">شحن جواهر براول ستارز</h3>
@@ -56,31 +62,31 @@
                     <button class="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded-lg transition">شحن الآن</button>
                 </div>
             </div>
-        </div>
 
-         <!-- البطاقة الرابعه -->
+            <!-- البطاقة الرابعة: Super Duolingo -->
             <div class="bg-gray-800 rounded-xl overflow-hidden shadow-lg border border-gray-700 flex flex-col">
-                <img src="<img src="https://imgsharehub.com/i/d62ucekb.webp" alt="Image hosted on ImgShareHub" class="w-full h-48 object-cover">" alt=" super duolingo " class="w-full h-48 object-cover">
+                <img src="https://imgsharehub.com/i/6yrk3ps3.webp" alt="شحن Super Duolingo" class="w-full h-48 object-cover">
                 <div class="p-4 flex-grow flex flex-col justify-between">
                     <div>
-                        <h3 class="text-xl font-bold mb-2">شحن super duolingo </h3>
-                        <p class="text-gray-400 text-sm mb-4">فوراً.</p>
-                    </div>
-                    <button class="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded-lg transition">شحن الآن</button>
-                </div>
-            </div
-
-                         <!-- البطاقة الخامسه -->
-            <div class="bg-gray-800 rounded-xl overflow-hidden shadow-lg border border-gray-700 flex flex-col">
-                <img src="<img src="https://imgsharehub.com/i/6yrk3ps3.webp" alt="Image hosted on ImgShareHub" class="w-full h-48 object-cover">" alt=" Blood strike " class="w-full h-48 object-cover">
-                <div class="p-4 flex-grow flex flex-col justify-between">
-                    <div>
-                        <h3 class="text-xl font-bold mb-2">شحن Blood strike </h3>
-                        <p class="text-gray-400 text-sm mb-4">احصل على أحدث السكنات والأدوات فوراً.</p>
+                        <h3 class="text-xl font-bold mb-2">شحن Super Duolingo</h3>
+                        <p class="text-gray-400 text-sm mb-4">تعلم بدون إعلانات وبميزات كاملة.</p>
                     </div>
                     <button class="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded-lg transition">شحن الآن</button>
                 </div>
             </div>
+
+            <!-- البطاقة الخامسة: Blood Strike -->
+            <div class="bg-gray-800 rounded-xl overflow-hidden shadow-lg border border-gray-700 flex flex-col">
+                <img src="https://imgsharehub.com/i/3r2q0p99.webp" alt="شحن Blood Strike" class="w-full h-48 object-cover">
+                <div class="p-4 flex-grow flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-xl font-bold mb-2">شحن Blood Strike</h3>
+                        <p class="text-gray-400 text-sm mb-4">احصل على الذهب والأسلحة فوراً.</p>
+                    </div>
+                    <button class="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded-lg transition">شحن الآن</button>
+                </div>
+            </div>
+        </div>
     </main>
 
     <!-- Footer -->
@@ -89,3 +95,6 @@
     </footer>
 </body>
 </html>
+```
+
+بعد استبدال كامل الكود، اضغط على **Commit changes** لحفظ الملف، ثم انتظر دقيقة وقم بتحديث صفحة موقعك.
