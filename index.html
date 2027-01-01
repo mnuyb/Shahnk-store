@@ -113,9 +113,14 @@
     <div id="modal-pubg" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/70 p-4">
         <div class="bg-slate-900 border border-slate-700 rounded-2xl p-6 max-w-md w-full text-center">
             <h3 class="text-2xl font-bold mb-4 text-white">شحن شدات ببجي</h3>
-            <p class="text-slate-300 mb-4">60 شدة بسعر <span class="text-amber-400 font-bold">13,500 جنيه سوداني</span></p>
+             <p class="text-slate-300 mb-4">سعر الدولار: <span class="text-amber-400 font-bold">13,500 جنيه سوداني</span></p>
+            <div class="mb-6">
+                <label class="block text-sm text-slate-400 mb-2">أدخل السعر بالدولار لحساب المبلغ بالسوداني:</label>
+                <input type="number" id="usd-bloodstrike" placeholder="أدخل الدولار" oninput="calculatePrice('bloodstrike')" class="w-full bg-slate-800 border border-slate-700 rounded-xl p-3 text-white text-center focus:outline-none focus:border-amber-500">
+                <p id="total-bloodstrike" class="mt-3 font-bold text-lg text-amber-400">0 جنيه سوداني</p>
+            </div>
             <a href="https://wa.me/249961687155?s=t" target="_blank" class="block w-full bg-emerald-600 hover:bg-emerald-500 text-white font-bold py-3 rounded-xl transition mb-4">تواصل عبر واتساب للإتمام</a>
-            <button onclick="closeModal('pubg')" class="text-slate-400 hover:text-white text-sm">إغلاق</button>
+            <button onclick="closeModal('bloodstrike')" class="text-slate-400 hover:text-white text-sm">إغلاق</button>
         </div>
     </div>
 
@@ -123,11 +128,17 @@
     <div id="modal-fortnite" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/70 p-4">
         <div class="bg-slate-900 border border-slate-700 rounded-2xl p-6 max-w-md w-full text-center">
             <h3 class="text-2xl font-bold mb-4 text-white">شحن فيبوكس فورتنايت</h3>
-            <p class="text-slate-300 mb-4">اختر الباقة المطلوبة وتواصل معنا لتأكيد السعر.</p>
+             <p class="text-slate-300 mb-4">سعر الدولار: <span class="text-amber-400 font-bold">13,500 جنيه سوداني</span></p>
+            <div class="mb-6">
+                <label class="block text-sm text-slate-400 mb-2">أدخل السعر بالدولار لحساب المبلغ بالسوداني:</label>
+                <input type="number" id="usd-bloodstrike" placeholder="أدخل الدولار" oninput="calculatePrice('bloodstrike')" class="w-full bg-slate-800 border border-slate-700 rounded-xl p-3 text-white text-center focus:outline-none focus:border-amber-500">
+                <p id="total-bloodstrike" class="mt-3 font-bold text-lg text-amber-400">0 جنيه سوداني</p>
+            </div>
             <a href="https://wa.me/249961687155?s=t" target="_blank" class="block w-full bg-emerald-600 hover:bg-emerald-500 text-white font-bold py-3 rounded-xl transition mb-4">تواصل عبر واتساب للإتمام</a>
-            <button onclick="closeModal('fortnite')" class="text-slate-400 hover:text-white text-sm">إغلاق</button>
+            <button onclick="closeModal('bloodstrike')" class="text-slate-400 hover:text-white text-sm">إغلاق</button>
         </div>
     </div>
+
 
     <!-- 3. واجهة براول ستارز -->
     <div id="modal-brawl" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/70 p-4">
@@ -148,7 +159,7 @@
     <div id="modal-duolingo" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/70 p-4">
         <div class="bg-slate-900 border border-slate-700 rounded-2xl p-6 max-w-md w-full text-center">
             <h3 class="text-2xl font-bold mb-4 text-white">شحن Super Duolingo</h3>
-            <p class="text-slate-300 mb-4">اشتراك الشهر بسعر <span class="text-amber-400 font-bold">66,000 جنيه سوداني</span></p>
+            <p class="text-slate-300 mb-4">اشتراك الشهر بسعر <span class="text-amber-400 font-bold">40,000 جنيه سوداني</span></p>
             <a href="https://wa.me/249961687155?s=t" target="_blank" class="block w-full bg-emerald-600 hover:bg-emerald-500 text-white font-bold py-3 rounded-xl transition mb-4">تواصل عبر واتساب للإتمام</a>
             <button onclick="closeModal('duolingo')" class="text-slate-400 hover:text-white text-sm">إغلاق</button>
         </div>
